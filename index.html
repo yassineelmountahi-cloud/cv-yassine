@@ -21,10 +21,10 @@ footer{overflow-wrap:anywhere}em{font-size:clamp(21px,3vw,29px)}
 #home .identity{display:flex;align-items:center;gap:18px;font-size:21px;font-weight:650;line-height:1.35}
 #home img{position:static;width:84px;height:84px;border-radius:50%;border:2px solid #ff983f}
 #home .role{font-size:16px;color:#c6d9e1;font-weight:400}
-#home .tag{display:grid;width:fit-content;max-width:100%;font:800 clamp(22px,2.65vw,48px)/1.16 "Segoe UI",sans-serif;letter-spacing:.035em;color:#ffab58;text-shadow:0 2px 12px #03101e;transform-style:preserve-3d;animation:rotateWelcome 9s linear infinite}
+#home .tag{display:grid;width:fit-content;max-width:100%;font:800 clamp(22px,2.65vw,48px)/1.16 "Segoe UI",sans-serif;letter-spacing:.035em;color:#ffab58;text-shadow:0 2px 12px #03101e;transform-style:preserve-3d;animation:rotateWelcome 8s linear infinite}
 #home .tag div{grid-area:1/1;backface-visibility:hidden;text-wrap:balance}
 #home .tag div+div{transform:rotateX(180deg)}
-@keyframes rotateWelcome{0%{transform:perspective(1200px) rotateX(-12deg)}35%{transform:perspective(1200px) rotateX(12deg);animation-timing-function:ease-in-out}50%{transform:perspective(1200px) rotateX(168deg)}85%{transform:perspective(1200px) rotateX(192deg);animation-timing-function:ease-in-out}100%{transform:perspective(1200px) rotateX(348deg)}}
+@keyframes rotateWelcome{from{transform:perspective(1200px) rotateX(0deg)}to{transform:perspective(1200px) rotateX(360deg)}}
 @media(prefers-reduced-motion:reduce){#home .tag{animation:none}#home .tag div+div{display:none}}
 #home h1{font-size:clamp(36px,5.6vw,96px);letter-spacing:-.05em;line-height:1.03;margin:20px 0}
 #home p{max-width:470px;font-size:clamp(17px,1.35vw,22px);color:#e2edf2}
