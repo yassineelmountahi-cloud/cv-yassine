@@ -15,7 +15,19 @@ footer{overflow-wrap:anywhere}em{font-size:clamp(21px,3vw,29px)}
 @media print{@page{size:A4;margin:10mm}article:not([hidden]){display:block;padding:0!important}.bio,.career{display:block;padding:0;background:white}.bio>*{margin:5pt 0}.bio p,p{margin:3pt 0}h2,h3{margin:8pt 0 3pt}body{line-height:1.28}header{gap:15px}aside,footer,footer a{color:#17334a}p{break-inside:avoid}}
 .dl{padding:8px 13px;background:#18364e;color:white;border-radius:9px}.dl.pdf{background:#086a62}.dl:hover{background:#254f70}nav{gap:9px}nav button:last-child{background:white;color:#15304a}@media(max-width:720px){nav .dl{order:5;flex:1;text-align:center;font-size:13px;padding:10px 4px;white-space:nowrap}nav b{display:none}nav>a:first-child{margin-right:auto}nav{justify-content:center}}
 #downloads{position:relative;z-index:5}#downloads summary{display:flex;align-items:center;gap:12px;background:#086a62;color:white;padding:8px 15px;border-radius:9px;cursor:pointer;font-weight:600;list-style:none}#downloads summary::-webkit-details-marker{display:none}#downloads summary:after{content:"▾"}#downloads[open] summary:after{transform:rotate(180deg)}#downloads div{position:absolute;top:calc(100% + 6px);right:0;width:180px;padding:5px;border:1px solid #d5e1e4;background:white;border-radius:12px;box-shadow:0 10px 24px #10294230}#downloads .dl{display:block;color:#15304a;background:white;padding:10px 14px;text-align:left}#downloads .dl:is(:hover,:focus){background:#e2f4f1;color:#076962}@media(max-width:720px){#downloads summary{font-size:13px;padding:8px 10px}#downloads div{right:auto;left:50%;transform:translateX(-50%)}}
-</style>
+@media screen{
+body.reading{isolation:isolate;background:#081827}
+body.reading::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#04172966,#04172940),url("atelier.png") center/cover no-repeat}
+.reading nav{color:white;text-shadow:0 1px 5px #03101e}
+.reading nav button,.reading #downloads{color:#15304a;text-shadow:none}
+.reading main{background:transparent;box-shadow:0 14px 54px #020d1966}
+.reading header{background:linear-gradient(100deg,#071d32f5 5%,#092c43d9 48%,#08223370 100%)}
+.reading footer{text-shadow:0 1px 4px #000}
+.reading article{background:rgba(255,255,255,.94)}
+.reading .bio{background:rgba(220,241,240,.72)}
+@media(max-width:760px){body.reading::before{background-position:72% center}.reading header{background:#071d32bc}}
+}
+@media print{body.reading{background:white}}</style>
 <style>
 #home{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:5vh 7vw;gap:40px;color:white;background:linear-gradient(90deg,#03101ef5,#03101ebe 37%,transparent 78%),linear-gradient(0deg,#020e1bea,transparent 35%),url("atelier.png") center/cover}
 #home .identity{display:flex;align-items:center;gap:18px;font-size:21px;font-weight:650;line-height:1.35}
